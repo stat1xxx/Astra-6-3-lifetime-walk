@@ -1,0 +1,6 @@
+parameter,value,unit,source
+steps_per_day,4961,steps,"Althoff et al., Nature 547 (2017)"
+stride,0.70,m,typical adult step length
+walking_years,72,years,1st birthday to age 73
+earth_circumference,40075,km,WGS-84 equator
+moon_distance,384400,km,NASA Moon fact sheet (mean)
